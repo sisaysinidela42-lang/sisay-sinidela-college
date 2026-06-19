@@ -1,0 +1,6 @@
+{
+  "name": "Sisay Sinidela College",
+  "description": "Official website for Sisay Sinidela College of Business and Economics in Konso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
